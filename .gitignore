@@ -1,0 +1,15 @@
+# Common WordPress ignores
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+*.zip
+
+# OS X
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
